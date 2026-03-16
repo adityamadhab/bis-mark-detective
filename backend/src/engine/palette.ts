@@ -3,7 +3,7 @@ import sharp from 'sharp'
 const HUE_BINS = 18
 const SAT_BINS = 3
 const VAL_BINS = 3
-const TOTAL = HUE_BINS * SAT_BINS * VAL_BINS // 162
+const TOTAL = HUE_BINS * SAT_BINS * VAL_BINS
 
 function rgbToHsv(r: number, g: number, b: number): [number, number, number] {
   const rn = r / 255, gn = g / 255, bn = b / 255

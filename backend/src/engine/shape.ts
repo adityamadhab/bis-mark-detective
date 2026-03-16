@@ -26,6 +26,8 @@ async function toGreyArray(buf: Buffer, size = 256): Promise<Uint8Array> {
   const { data } = await sharp(buf)
     .resize(size, size, { fit: 'fill' })
     .greyscale()
+    .normalize()   // stretch contrast for noisy real-world photos
+    .sharpen()
     .raw()
     .toBuffer({ resolveWithObject: true })
   return new Uint8Array(data)

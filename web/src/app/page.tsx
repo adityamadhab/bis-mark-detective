@@ -13,7 +13,6 @@ export default function Home() {
       <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
         <p className="text-gray-300 leading-relaxed">
           Verify if a product&apos;s certification mark is genuine.
-          Works on mobile — no app needed. Upload a photo or paste an image URL.
         </p>
       </div>
 
@@ -83,6 +82,9 @@ export default function Home() {
           <span className="px-3 py-1 rounded-full bg-green-900/50 text-green-300 text-sm font-medium">FSSAI</span>
           <span className="px-3 py-1 rounded-full bg-teal-900/50 text-teal-300 text-sm font-medium">Agmark</span>
           <span className="px-3 py-1 rounded-full bg-purple-900/50 text-purple-300 text-sm font-medium">Woolmark</span>
+          <span className="px-3 py-1 rounded-full bg-indigo-900/50 text-indigo-300 text-sm font-medium">BIS CRS Mark</span>
+          <span className="px-3 py-1 rounded-full bg-yellow-900/50 text-yellow-300 text-sm font-medium">BIS Precious Metal Hallmark</span>
+          <span className="px-3 py-1 rounded-full bg-emerald-900/50 text-emerald-300 text-sm font-medium">BEE Star Label</span>
         </div>
       </div>
     </div>
